@@ -1,0 +1,10 @@
+*.exe
+*.bak
+*.log
+dist/
+test_run/
+auto_unzip_passwords.txt
+__pycache__/
+.vs/
+bin/
+obj/
